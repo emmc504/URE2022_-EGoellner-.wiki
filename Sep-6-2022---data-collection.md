@@ -5,4 +5,4 @@ Methods:
 Followed the Protocol #2 (Data Collection) version 2022
 
 Results and Notes:
-Processed 20 papers. 
+Processed 20 papers. Many were not previously mentioned in the Justice League database.
